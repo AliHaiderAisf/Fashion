@@ -1,0 +1,70 @@
+nav {
+  width: 90%;
+  /* background-color: blue; */
+  display: flex;
+  padding: 4px 0;
+  position: fixed;
+  /* top: 0;
+    left: 0; */
+  align-items: center;
+  justify-content: space-between;
+  /* z-index: 10; */
+  margin-top: 45px;
+  margin: auto;
+  
+  position: fixed;
+  width: 100%;
+  padding: 15px;
+  transition: background-color 0.3s ease;
+
+}
+ul li {
+  list-style: none;
+  display: inline-block;
+  justify-content: space-between;
+  padding: 0 20px;
+  font-size: 18px;
+  margin-left: 35px;
+  color: #224f34;
+}
+ul {
+  width: 590px;
+  margin-left: 7rem;
+}
+.logo {
+  height: 35px;
+  width: 86px;
+  margin-left: 120px;
+}
+.cartLogo {
+  height: 30px;
+  width: 30px;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+.menu {
+  height: 50px;
+  width: 30px;
+  display: none;
+}
+.btn{
+    margin-right: 7rem;
+}
+.border{
+  position: relative;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+.border::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #224f34;
+  transition: width 0.5s ease-in-out;
+}
+.border:hover::after{
+  width: 100%;
+}

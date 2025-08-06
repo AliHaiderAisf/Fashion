@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+.btn{
+    height: 43px;
+    width: 120px;
+    border: 2px solid #224F34;
+    background: transparent;
+    border-radius: 2px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.9s,box-shadow 0.9s;
+}
+.btn:hover{
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    
+}
+.btn-dark{
+    height: 43px;
+    width: 180px;
+    border: none;
+    background: #224F34;
+    color: white;
+    border-radius: 2px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(255, 18, 18, 0.2);
+    transition: background-color 0.9s,box-shadow 0.9s;
+}
+.btn-dark:hover{
+    box-shadow: 3px 3px 50px rgb(29, 247, 76);
+    
+}
+/* for cards */
+.card{
+    width: 250px;
+    height: 466;
+
+}
+
+.pricecontainer{
+    display: flex;
+    justify-content: space-evenly;
+}
+.price{
+    border-right: 0.1px solid #454545;
+    padding-right: 35px;
+    color: #454545;
+}
+.txt {
+    display: flex;
+    padding: 5px 5px;
+    font-size: 15px;
+    justify-content: center;
+}
+.rating{
+    display: flex;
+    color: #454545;
+}
+.star{
+    color: #F5D426;
+    height: 17px;
+    justify-content: center;
+    margin-left: 5px;
+    
+}

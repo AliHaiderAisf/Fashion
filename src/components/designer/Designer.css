@@ -1,0 +1,57 @@
+.designContainer{
+    height: 120vh;
+    margin-top: 20px;
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+.bigtxt{
+    /* border: solid ; */
+    padding: 20px 20px;
+    margin-top: 40px;
+}
+.smalltxt{
+    font-size: 18px;
+}
+.card3{
+    width: 250px;
+    height: 466;
+    margin-top: 40px;
+    transition: transform 0.3s;
+}
+
+.card3:hover{
+    transform: translateY(-20px);
+}
+
+.pricecontainer3{
+    display: flex;
+    justify-content: center;
+}
+.p1{
+    font-size: 15px;
+}
+.txt {
+    display: flex;
+    padding: 5px 5px;
+    font-size: 15px;
+    justify-content: center;
+}
+.pic3{
+    display: flex;
+    height: 320px;
+    width: 250px;
+    /* object-fit: cover; */
+    background: #A9D4BA;
+    
+    
+}

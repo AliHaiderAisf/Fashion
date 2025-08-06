@@ -1,0 +1,57 @@
+/* Base styles */
+body {
+    transition: background-color 0.5s, color 0.5s;
+  }
+  
+  /* Light mode styles */
+  body.light-mode {
+    background-color: white;
+    color: black;
+  }
+  
+  /* Elements with #454545 color in light mode */
+  .text-element {
+    color: #454545;
+  }
+  
+  /* Dark mode styles */
+  body.dark-mode {
+    background-color: #000000; /* Matte black */
+    color: white;
+  }
+  
+  /* Change #454545 color to white in dark mode */
+  body.dark-mode .text-element {
+    color: white;
+  }
+  
+  /* Navbar styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f8f9fa; /* Light mode background */
+  }
+  
+  body.dark-mode .navbar {
+    background-color: #333; /* Dark mode background */
+  }
+  
+  /* Button styles */
+  button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #454545; /* Light mode font color */
+  }
+  
+  body.dark-mode button {
+    color: white; /* Dark mode font color */
+  }
+  
+  /* Additional styles */
+  .home, .about, .contact {
+    padding: 20px;
+  }
+  
