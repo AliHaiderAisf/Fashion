@@ -15,7 +15,7 @@ const Selling = () => {
         <div className="card1 card">
           <div className="pic"style={{background:'#93B9A2'}}>
           <img
-              src="src\assets\pexels-dima-valkov-6211621 1.png"
+              src="/pexels-dima-valkov-6211621 1.png"
               alt=""
               srcset=""
           />
@@ -34,7 +34,7 @@ const Selling = () => {
         <div className="card1 card">
           <div className="pic"style={{background:'#A9D4BA'}}>
           <img
-              src="src\assets\pexels-dima-valkov-6211616 (1) 2.png"
+              src="/pexels-dima-valkov-6211616 (1) 2.png"
               alt=""
               srcset=""
           />
@@ -54,7 +54,7 @@ const Selling = () => {
         <div className="card1 card">
           <div className="pic" style={{background:'#D9D9D9'}}>
           <img
-              src="src\assets\pexels-dima-valkov-6503007 3.png"
+              src="/pexels-dima-valkov-6503007 3.png"
               alt=""
               srcset=""
           />

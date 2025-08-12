@@ -12,9 +12,9 @@ const Designer = () => {
       
       <div className="imgcontainer">
               <div className="card3">
-                <div className="pic3"style={{background:'#93B9A2'}}>
+                <div className="pic3"style={{background:'#232725ff'}}>
                 <img
-                    src="src\assets\d1.png"
+                    src="/d1.png"
                     alt=""
                     srcset=""
                     style={{backgroundColor:'#D3E2D7',width:'400px'}}/>
@@ -31,7 +31,7 @@ const Designer = () => {
               <div className="card3">
                 <div className="pic3"style={{background:'#A9D4BA'}}>
                 <img
-                    src="src\assets\d2.png"
+                    src="/d2.png"
                     alt=""
                     srcset=""
                 style={{width:'400px'}}/>
@@ -49,7 +49,7 @@ const Designer = () => {
               <div className="card1 card3">
                 <div className="pic3" style={{background:'#D9D9D9'}}>
                 <img
-                    src="src\assets\d3.png"
+                    src="/d3.png"
                     alt=""
                     srcset=""
                     style={{width:'400px'}}/>

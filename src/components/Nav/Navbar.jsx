@@ -20,14 +20,14 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
   }, []);
   return (
     <nav className="navbar" style={{ backgroundColor: bgColor }}>
-      <img src="src\assets\Rivo.png" alt="" className="logo" />
+      <img src="/Rivo.png" alt="" className="logo" />
       <ul>
         <li className="border">HOME</li>
         <li className="border">SHOP</li>
         <li className="border">FEATURES</li>
         <li className="border">CONTACT</li>
       </ul>
-      <img src="src\assets\Group 1.png" alt="" className="cartLogo" />
+      <img src="/Group 1.png" alt="" className="cartLogo" />
       <button className="btn">LOGIN</button>
       <GiHamburgerMenu className="menu" />
       <button

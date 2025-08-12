@@ -47,7 +47,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2" style={{ background: "#D9D9D9" }}>
               <img
-                src="src\assets\11.png"
+                src="/11.png"
                 alt=""
                 srcset=""
                 style={{ width: "240px" }}
@@ -67,7 +67,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2" style={{ background: "#A9D4BA" }}>
               <img
-                src="src\assets\12.png"
+                src="/12.png"
                 alt=""
                 srcset=""
                 style={{ width: "240px" }}
@@ -87,7 +87,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2" style={{ background: "#EAEBF0" }}>
               <img
-                src="src\assets\13.png"
+                src="/13.png"
                 alt=""
                 srcset=""
                 style={{ height: "282px", width: "240px" }}
@@ -106,7 +106,7 @@ const Products = () => {
 
           <div className="card2">
             <div className="pic2" style={{ background: "#DDECE2" }}>
-              <img src="src\assets\14.png" alt="" srcset="" />
+              <img src="/14.png" alt="" srcset="" />
             </div>
             <div className="txtcontainer">
               <div className="txt2">Regular Fit Long Sleeve Top</div>
@@ -122,7 +122,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2">
               <img
-                src="src\assets\15.png"
+                src="/15.png"
                 alt=""
                 srcset=""
                 style={{ width: "240px" }}
@@ -142,7 +142,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2">
               <img
-                src="src\assets\16.png"
+                src="/16.png"
                 alt=""
                 srcset=""
                 style={{ width: "240px" }}
@@ -162,7 +162,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2">
               <img
-                src="src\assets\17.png"
+                src="/17.png"
                 alt=""
                 srcset=""
                 style={{ width: "240px" }}
@@ -182,7 +182,7 @@ const Products = () => {
           <div className="card2">
             <div className="pic2">
               <img
-                src="src\assets\18.png"
+                src="/18.png"
                 alt=""
                 srcset=""
                 style={{ width: "240px" }}
@@ -202,7 +202,7 @@ const Products = () => {
           <div className="offerContainer">
             <div className="left">
               <img
-                src="src\assets\21.png"
+                src="/21.png"
                 alt=""
                 style={{ display: "flex", height: "450px", marginTop: "39px" }}
               />

@@ -12,7 +12,7 @@ const Hero = () => {
                 EXPLORE NOW
         </div>
             </div>
-            <img src="src\assets\Mask group (1).png" alt="" className='girl' />
+            <img src="/Mask group (1).png" alt="" className='girl' />
     </div>
   )
 }

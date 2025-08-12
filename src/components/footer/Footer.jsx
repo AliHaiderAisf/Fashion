@@ -11,7 +11,7 @@ const Footer = () => {
       <div className="container2">
         <div className="content1">
           <div className="Foot-logo">
-            <img src="src\assets\Rivo (1).png" alt=""className="logo-1" />
+            <img src="/Rivo (1).png" alt=""className="logo-1" />
           </div>
           <p className="Foot-p">Social Media</p>
           <div className="social-icons">
